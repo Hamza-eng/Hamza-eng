@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Abdirahman 👋
 
-<!--
-**Hamza-eng/Hamza-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AWS Certified Solutions Architect – Associate ☁️
 
-Here are some ideas to get you started:
+I focus on building and troubleshooting cloud infrastructure on AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- AWS Certified Solutions Architect – Associate (2026)
+
+## Skills
+- AWS EC2
+- AWS S3
+- AWS VPC
+- Elastic Load Balancing
+- CloudWatch
+- IAM
+
+## Projects
+- AWS Cloud Resume Challenge
+- Static Website on S3 + CloudFront
+- EC2 + Load Balancer Architecture
+- VPC Networking Lab
+
+## Location
+Ottawa, Canada
+
+## Current Goal
+Becoming a professional Cloud Engineer specializing in AWS infrastructure and troubleshooting.
